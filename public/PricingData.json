@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "name": "Starter",
+    "price": 0,
+    "currency": "BDT",
+    "description": "Basic plan for small ticket counters",
+    "features": [
+      "1 counter access",
+      "Manual ticket booking",
+      "Ticket history",
+      "Basic dashboard",
+      "Daily sales report",
+      "Customer basic info",
+      "Ticket search",
+      "Mobile friendly panel"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Basic",
+    "price": 299,
+    "currency": "BDT",
+    "description": "For small ticket businesses",
+    "features": [
+      "2 counters",
+      "Ticket booking system",
+      "Customer database",
+      "Ticket cancellation",
+      "Daily & weekly reports",
+      "Seat availability view",
+      "Export report (PDF)",
+      "Email support"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Basic Plus",
+    "price": 499,
+    "currency": "BDT",
+    "description": "For growing ticket counters",
+    "features": [
+      "3 counters",
+      "Seat management",
+      "Sales dashboard",
+      "Customer database",
+      "Ticket refund system",
+      "Weekly & monthly reports",
+      "Seat map visualization",
+      "Notification alerts"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Standard",
+    "price": 799,
+    "currency": "BDT",
+    "description": "Advanced features for counters",
+    "features": [
+      "5 counters",
+      "Real-time ticket tracking",
+      "Customer management",
+      "Sales analytics",
+      "Seat availability system",
+      "Report export (PDF/Excel)",
+      "Notification system",
+      "Role based user access"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Standard Plus",
+    "price": 999,
+    "currency": "BDT",
+    "description": "For medium ticket agencies",
+    "features": [
+      "10 counters",
+      "User role management",
+      "Customer SMS notification",
+      "Seat map system",
+      "Ticket cancellation & refund",
+      "Monthly reports",
+      "Sales analytics dashboard",
+      "Priority support"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Business",
+    "price": 1499,
+    "currency": "BDT",
+    "description": "For medium transport companies",
+    "features": [
+      "15 counters",
+      "Multi-user access",
+      "Discount system",
+      "Promo code support",
+      "Customer notifications",
+      "Advanced analytics",
+      "Staff activity tracking",
+      "Cloud backup"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Business Plus",
+    "price": 1999,
+    "currency": "BDT",
+    "description": "Large ticket counter businesses",
+    "features": [
+      "20 counters",
+      "Multi-branch management",
+      "Automated reports",
+      "Route management system",
+      "Bus schedule management",
+      "Staff performance tracking",
+      "Cloud data backup",
+      "Priority support"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Pro",
+    "price": 2499,
+    "currency": "BDT",
+    "description": "Advanced ticket management tools",
+    "features": [
+      "Unlimited counters",
+      "QR / Barcode ticket scanning",
+      "Online booking integration",
+      "Advanced analytics",
+      "API access",
+      "Automated ticket validation",
+      "Activity logs",
+      "Premium support"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Premium",
+    "price": 3499,
+    "currency": "BDT",
+    "description": "Professional ticket system",
+    "features": [
+      "Unlimited branches",
+      "Online payment gateway",
+      "Promo code system",
+      "Customer notification system",
+      "Advanced reporting",
+      "Seat lock system",
+      "Agent / reseller panel",
+      "Dedicated support"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Enterprise",
+    "price": 4999,
+    "currency": "BDT",
+    "description": "Complete enterprise ticket solution",
+    "features": [
+      "Unlimited counters & users",
+      "White-label system",
+      "Custom integrations",
+      "Advanced security system",
+      "Custom reports & analytics",
+      "Real-time monitoring dashboard",
+      "Full API integration",
+      "24/7 priority support"
+    ]
+  }
+]
